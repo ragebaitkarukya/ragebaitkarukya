@@ -23,7 +23,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### <img src="assets/asklaava-logo.png" width="26" align="top"> AskLaava
+### <img src="assets/asklaava-logo-white.svg" width="26" align="top"> AskLaava
 
 Hold <kbd>Alt</kbd> + <kbd>Space</kbd> and ask out loud. AskLaava looks at your screen, explains what’s on it in a real voice, sketches it, turns it into 3D when that helps, and can do the task for you. Free for Windows.
 
