@@ -23,7 +23,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### <img src="assets/asklaava-logo-white.png" width="26" align="top"> AskLaava
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/asklaava-logo-white.png"><img src="assets/asklaava-logo.png" width="26" align="top" alt=""></picture> AskLaava
 
 Hold <kbd>Alt</kbd> + <kbd>Space</kbd> and ask out loud. AskLaava looks at your screen, explains what’s on it in a real voice, sketches it, turns it into 3D when that helps, and can do the task for you. Free for Windows.
 
@@ -35,7 +35,7 @@ Hold <kbd>Alt</kbd> + <kbd>Space</kbd> and ask out loud. AskLaava looks at your 
 </td>
 <td width="50%" valign="top">
 
-### <img src="assets/zenith-logo.svg" width="26" align="top"> Zenith
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/zenith-logo-dark.svg"><img src="assets/zenith-logo.svg" width="26" align="top" alt=""></picture> Zenith
 
 Type your town and watch every satellite above it move in real time on a 3D globe. It tells you when the ISS will fly over, which meteor shower is next, and where the next rocket leaves from. Point at any satellite to find out what it is.
 
@@ -49,7 +49,7 @@ Type your town and watch every satellite above it move in real time on a 3D glob
 <tr>
 <td width="50%" valign="top">
 
-### <img src="assets/aegistrace-logo.svg" width="26" align="top"> AegisTrace
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/aegistrace-logo-dark.svg"><img src="assets/aegistrace-logo.svg" width="26" align="top" alt=""></picture> AegisTrace
 
 A flight recorder and kill switch for AI agents. It logs every step an agent takes, scores how risky it is, and lets you stop it in one click. Everything stays on your own machine.
 
@@ -61,7 +61,7 @@ A flight recorder and kill switch for AI agents. It logs every step an agent tak
 </td>
 <td width="50%" valign="top">
 
-### <img src="assets/synflow-logo.svg" width="26" align="top"> SynFlow
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/synflow-logo-dark.svg"><img src="assets/synflow-logo.svg" width="26" align="top" alt=""></picture> SynFlow
 
 A Chrome extension for people whose focus drifts while reading. When it notices you slipping, it calms the page down with a reading ruler, bolder word starts and fewer distractions.
 
