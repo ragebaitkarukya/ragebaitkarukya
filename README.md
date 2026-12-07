@@ -6,7 +6,7 @@
 
 <p align="center">
   I’m in class 12 in Udaipur, Rajasthan. After school I build things I want to exist:<br>
-  a voice helper for Windows, a safety net for AI agents, a reading tool for wandering minds and a live map of the sky.
+  a voice helper for Windows, a safety net for AI agents, a reading tool for wandering minds, a live map of the sky and a flight recorder for robots.
 </p>
 
 <p align="center">
@@ -70,6 +70,22 @@ A Chrome extension for people whose focus drifts while reading. When it notices 
 <a href="https://synflow-lilac.vercel.app"><img src="https://img.shields.io/badge/website-synflow-8b5cf6?style=flat-square" alt="SynFlow"></a>
 <img src="https://img.shields.io/badge/Chrome-extension-f4b400?style=flat-square" alt="Chrome extension">
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/blackbox-logo-dark.svg"><img src="assets/blackbox-logo.svg" width="26" align="top" alt=""></picture> Black Box
+
+Open a robot arm's log and watch the run again in 3D. It checks every frame against six simple rules, like a joint stuck at its limit or a gripper closing on nothing, and takes you straight to the second it went wrong. Your file never leaves the browser.
+
+<a href="https://blackbox.manasworks.space"><img src="assets/blackbox.jpg" alt="Black Box"></a>
+
+<a href="https://blackbox.manasworks.space"><img src="https://img.shields.io/badge/live-blackbox.manasworks.space-ff5a1f?style=flat-square" alt="Black Box"></a>
+<img src="https://img.shields.io/badge/reads-MCAP_·_LeRobot-111111?style=flat-square" alt="MCAP and LeRobot">
+
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>
