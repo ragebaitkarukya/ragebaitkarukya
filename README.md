@@ -41,7 +41,7 @@ Type your town and watch every satellite above it move in real time on a 3D glob
 
 <a href="https://zenith.manasworks.space"><img src="assets/zenith.jpg" alt="Zenith"></a>
 
-<a href="https://zenith.manasworks.space"><img src="https://img.shields.io/badge/live-zenith.manasworks.space-3d6dff?style=flat-square" alt="Zenith"></a>
+<a href="https://zenith.manasworks.space"><img src="https://img.shields.io/badge/live-zenith-3d6dff?style=flat-square" alt="Zenith"></a>
 <img src="https://img.shields.io/badge/Three.js-GSAP-000000?style=flat-square" alt="Three.js and GSAP">
 
 </td>
@@ -77,11 +77,11 @@ A Chrome extension for people whose focus drifts while reading. When it notices 
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/blackbox-logo-dark.svg"><img src="assets/blackbox-logo.svg" width="26" align="top" alt=""></picture> Black Box
 
-Open a robot arm's log and watch the run again in 3D. It checks every frame against six simple rules, like a joint stuck at its limit or a gripper closing on nothing, and takes you straight to the second it went wrong. Your file never leaves the browser.
+Open a robot arm's log and watch the run again in 3D. It checks every frame against six simple rules, like a joint stuck at its limit or a gripper closing on nothing, and takes you straight to the second it went wrong. It can also scan a whole LeRobot dataset for bad episodes before you train, and check a motion you plan before the arm runs it. Your files never leave the browser.
 
 <a href="https://blackbox.manasworks.space"><img src="assets/blackbox.jpg" alt="Black Box"></a>
 
-<a href="https://blackbox.manasworks.space"><img src="https://img.shields.io/badge/live-blackbox.manasworks.space-ff5a1f?style=flat-square" alt="Black Box"></a>
+<a href="https://blackbox.manasworks.space"><img src="https://img.shields.io/badge/live-blackbox-3157ff?style=flat-square" alt="Black Box"></a>
 <img src="https://img.shields.io/badge/reads-MCAP_·_LeRobot-111111?style=flat-square" alt="MCAP and LeRobot">
 
 </td>
